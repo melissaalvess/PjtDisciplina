@@ -1,0 +1,12 @@
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\bin\Debug\PjtDisciplina2.exe.config
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\bin\Debug\PjtDisciplina2.exe
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\bin\Debug\PjtDisciplina2.pdb
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\obj\Debug\PjtDisciplina2.csproj.AssemblyReference.cache
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\obj\Debug\PjtDisciplina2.csproj.SuggestedBindingRedirects.cache
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\obj\Debug\PjtDisciplina2.CadDisciplinaUIL.resources
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\obj\Debug\PjtDisciplina2.Properties.Resources.resources
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\obj\Debug\PjtDisciplina2.csproj.GenerateResource.cache
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\obj\Debug\PjtDisciplina2.csproj.CoreCompileInputs.cache
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\obj\Debug\PjtDisciplina2.exe
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\obj\Debug\PjtDisciplina2.pdb
+C:\Users\unisanta\Downloads\PjtDisciplina2\PjtDisciplina2\obj\Debug\PjtDisciplina2.csproj.CopyComplete
